@@ -1,0 +1,7 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms claude_bernard_ai_curve_price_nonzero
+#print axioms claude_bernard_ai_unauthorized_disburse_rejected
+#print axioms claude_bernard_ai_over_reserve_disburse_rejected
+#print axioms claude_bernard_ai_disburse_conserves_reserve
+end LeanVerify
